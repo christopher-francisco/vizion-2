@@ -19,7 +19,7 @@ Every Homebrew formula, cask, Mac App Store app and VS Code extension is listed 
 
 ## Data
 
-- `.chezmoidata/packages.yaml`: `packages.<group>.{brews,casks,vscode,apps}`. The groups' meaning: `core` CLI tools every machine needs (LazyVim's `fd`, `lazygit`, `tree-sitter-cli` included); `dev` asdf, shellcheck; `gui` terminal, editors, Karabiner, Nerd Font casks for the iTerm profiles, VS Code extensions; `personal` personal apps; `mas` App Store apps.
+- `.chezmoidata/packages.yaml`: `packages.<group>.{brews,casks,vscode,apps}`. The groups' meaning: `core` CLI tools every machine needs (LazyVim's `fd`, `lazygit`, `tree-sitter-cli` included, and asdf for the runtimes LazyVim's Mason tools build with); `gui` terminal, editors, Karabiner, Nerd Font casks for the iTerm profiles, VS Code extensions; `personal` personal apps; `mas` App Store apps.
 - `test/expected/<profile>/Brewfile`: the rendered Brewfile per profile.
 
 ## Code map

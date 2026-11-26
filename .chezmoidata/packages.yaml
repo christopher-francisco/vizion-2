@@ -2,11 +2,9 @@
 # ~/.config/chezmoi/chezmoi.toml. Rendered into a Brewfile by .chezmoiscripts/run_onchange_before_10-brew.sh.tmpl.
 packages:
   core:
-    brews: [bat, bat-extras, fd, fzf, gawk, gh, git-delta, git-lfs, gnu-sed, jq, lazygit, neovim,
-            reattach-to-user-namespace, ripgrep, tmux, tree, tree-sitter-cli, wget,
-            zsh-autosuggestions, zsh-completions, zsh-syntax-highlighting]
-  dev:
-    brews: [asdf, shellcheck]
+    brews: [asdf, bat, bat-extras, fd, fzf, gawk, gh, git-delta, git-lfs, gnu-sed, jq, lazygit,
+            neovim, reattach-to-user-namespace, ripgrep, shellcheck, tmux, tree, tree-sitter-cli,
+            wget, zsh-autosuggestions, zsh-completions, zsh-syntax-highlighting]
   gui:
     casks: [iterm2, visual-studio-code, neovide-app, karabiner-elements, the-unarchiver,
             font-intone-mono-nerd-font, font-meslo-lg-nerd-font, font-fira-code-nerd-font]

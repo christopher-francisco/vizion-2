@@ -18,7 +18,7 @@ One command turns a fresh Mac into my working environment; each machine picks wh
 
 ### R2 — Profiles and groups
 
-- R2.1 Packages, configs and setup steps belong to **groups**: `core`, `dev`, `gui`, `personal`, `mas`, `enterprise`.
+- R2.1 Packages, configs and setup steps belong to **groups**: `core`, `gui`, `personal`, `mas`, `enterprise`.
 - R2.2 A **profile** (`personal`, `work`) only supplies the default for each group.
 - R2.3 First run asks for the profile and each group; answers live per machine in `~/.config/chezmoi/chezmoi.toml`, outside the repo, and aren't asked again.
 - R2.4 Answers can be changed later and re-applied, adding the newly selected parts.

@@ -53,7 +53,7 @@ Asked once by `.chezmoi.toml.tmpl` (`prompt*Once`); re-ask with `chezmoi init --
 | `profile` | Machine profile | | |
 | `name`, `email` | Git identity | | |
 | `theme` | Colour scheme (iTerm, tmux, Neovim); choices read from the iTerm theme profiles | `tokyonight` | `tokyonight` |
-| `groups.core`, `groups.dev` | always on | true | true |
+| `groups.core` | always on | true | true |
 | `groups.gui` | GUI apps | true | true |
 | `groups.personal`, `groups.mas` | personal apps, App Store apps | true | false |
 | `groups.enterprise`, `github.enterpriseHost` | gh login to a GitHub Enterprise host | false | true |

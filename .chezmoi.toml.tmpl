@@ -23,7 +23,6 @@ sourceDir = {{ .chezmoi.sourceDir | quote }}
   theme = {{ promptChoiceOnce . "theme" "Colour scheme (iTerm, tmux, Neovim)" $themes (ternary $oldTheme "tokyonight" (has $oldTheme $themes)) | quote }}
   [data.groups]
     core = true
-    dev = true
     {{- $gui := promptBoolOnce . "groups.gui" "Install GUI apps (iTerm, VS Code, Karabiner…)" true }}
     gui = {{ $gui }}
     personal = {{ promptBoolOnce . "groups.personal" "Install personal apps (1Password, Spotify, Blender…)" (not $isWork) }}

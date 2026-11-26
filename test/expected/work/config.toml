@@ -7,7 +7,6 @@
   theme = "tokyonight"
   [data.groups]
     core = true
-    dev = true
     gui = true
     personal = false
     mas = false
