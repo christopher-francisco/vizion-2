@@ -1,4 +1,4 @@
-"""The window flow of docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md: tmux running Neovim, with fake
+"""The window flow of docs/design/systems/colour-scheme.md: tmux running Neovim, with fake
 iTerm windows (one per scheme, kept attached together) that attach, take focus and flip light/dark.
 Each window answers what iTerm 3.7 answers (light/dark, OSC 10/11 colours, DECRQM, focus reports,
 ITERM_PROFILE). After each step, tmux's theme and every Neovim's scheme and 'background' must be

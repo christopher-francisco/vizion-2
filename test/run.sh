@@ -1,5 +1,5 @@
 #!/bin/bash
-# Regression suite (docs/requirements/0.1.0_TEST_SUITE.md).
+# Regression suite (docs/design/testing/test-suite.md).
 # Usage: test/run.sh [scenario…] [--host-only] [--unattended] [--update] [--keep] [--from-github]
 #   scenario       VM scenarios to run (test/fixtures/<scenario>.sh); default: personal work
 #   --host-only    host checks only (test/host/*.sh): seconds, no VM

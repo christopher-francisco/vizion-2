@@ -1,5 +1,5 @@
 -- Follow the colour scheme and light/dark of the iTerm window Neovim is shown in.
--- docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md
+-- docs/design/systems/colour-scheme.md
 --
 -- Inside tmux, tmux decides (tmux/theme.sh, the window in use: attached, focused, appearance
 -- changed) and calls apply() here; at startup Neovim reads tmux's choice (@theme). Asking the terminal

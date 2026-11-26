@@ -4,7 +4,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Ctrl+Opt+Cmd+N: Neovide scratch window (vizion-2 0.6.0_GUI_EDITORS)",
+                        "description": "Ctrl+Opt+Cmd+N: Neovide scratch window (vizion-2 tools/gui-editors)",
                         "manipulators": [
                             {
                                 "from": {
@@ -17,7 +17,7 @@
                         ]
                     },
                     {
-                        "description": "Ctrl+Opt+Cmd+V: VS Code window with an untitled file (vizion-2 0.6.0_GUI_EDITORS)",
+                        "description": "Ctrl+Opt+Cmd+V: VS Code window with an untitled file (vizion-2 tools/gui-editors)",
                         "manipulators": [
                             {
                                 "from": {
@@ -78,7 +78,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Ctrl+Opt+Cmd+N: Neovide scratch window (vizion-2 0.6.0_GUI_EDITORS)",
+                        "description": "Ctrl+Opt+Cmd+N: Neovide scratch window (vizion-2 tools/gui-editors)",
                         "manipulators": [
                             {
                                 "from": {
@@ -91,7 +91,7 @@
                         ]
                     },
                     {
-                        "description": "Ctrl+Opt+Cmd+V: VS Code window with an untitled file (vizion-2 0.6.0_GUI_EDITORS)",
+                        "description": "Ctrl+Opt+Cmd+V: VS Code window with an untitled file (vizion-2 tools/gui-editors)",
                         "manipulators": [
                             {
                                 "from": {
@@ -112,7 +112,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Ctrl+Opt+Cmd+N: Neovide scratch window (vizion-2 0.6.0_GUI_EDITORS)",
+                        "description": "Ctrl+Opt+Cmd+N: Neovide scratch window (vizion-2 tools/gui-editors)",
                         "manipulators": [
                             {
                                 "from": {
@@ -125,7 +125,7 @@
                         ]
                     },
                     {
-                        "description": "Ctrl+Opt+Cmd+V: VS Code window with an untitled file (vizion-2 0.6.0_GUI_EDITORS)",
+                        "description": "Ctrl+Opt+Cmd+V: VS Code window with an untitled file (vizion-2 tools/gui-editors)",
                         "manipulators": [
                             {
                                 "from": {

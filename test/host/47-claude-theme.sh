@@ -1,4 +1,4 @@
-# Claude Code's theme follows the iTerm window (docs/requirements/0.8.0_CLAUDE_CODE_THEME.md): a
+# Claude Code's theme follows the iTerm window (docs/design/tools/claude-code.md): a
 # palette per scheme and light/dark, the sync script picking the right one, the settings merge.
 palettes=$REPO/dot_claude/vizion/themes
 [ -n "${schemes_json:-}" ] || { skip "Claude Code theme (no colour schemes: 46-colour-schemes.sh)"; return 0; }

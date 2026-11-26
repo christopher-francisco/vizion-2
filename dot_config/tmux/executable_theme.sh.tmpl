@@ -1,6 +1,6 @@
 #!/bin/sh
 # tmux hooks (tmux.conf): the theme follows the iTerm window in use, its profile's colour scheme in
-# its light/dark. docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md
+# its light/dark. docs/design/systems/colour-scheme.md
 # Usage: theme.sh <event> <client> [dark|light]   (client: #{hook_client}, the one the hook fired for;
 # #{client_*} in a hook can describe another client)
 #   attached     a window attached: remember its iTerm profile, make it the active one
@@ -34,7 +34,7 @@ case $(tmux show -sv "@iterm_profile_$key" 2>/dev/null) in
   *) scheme={{ .theme }} ;; # This Mac (the machine's scheme), another terminal
 esac
 # Claude Code too, before the check below: a Claude outside tmux may have taken it over since
-# (docs/requirements/0.8.0_CLAUDE_CODE_THEME.md). Cheap when it's already right.
+# (docs/design/tools/claude-code.md). Cheap when it's already right.
 [ -x "$HOME/.claude/vizion/theme.sh" ] && "$HOME/.claude/vizion/theme.sh" "$scheme" "$appearance"
 [ "$(tmux show -gv @theme 2>/dev/null)" = "$scheme-$appearance" ] && exit 0
 tmux source-file "$HOME/.config/tmux/themes/$scheme-$appearance.tmux.conf"

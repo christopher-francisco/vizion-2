@@ -26,7 +26,7 @@ done)
 missing "chezmoi status is empty (except scripts that run on every apply)" "$status"
 missing "the source has no local changes (lock files not rewritten)" "$(git -C "$src" status --porcelain)"
 
-# --- Colour scheme: tmux and Neovim follow the iTerm window attached from (0.3.0_COLOUR_SCHEME_SYNC.md)
+# --- Colour scheme: tmux and Neovim follow the iTerm window attached from (docs/design/systems/colour-scheme.md)
 python3 -I "$here/attach.py" "$(data '{{ includeTemplate "colour-schemes.json" . }}')" "$(data '{{ .theme }}')"
 
 # --- Homebrew

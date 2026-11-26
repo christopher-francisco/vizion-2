@@ -1,6 +1,7 @@
 .oh-my-zsh/cache
 CLAUDE.md
 README.md
+backlog
 bin
 docs
 linked

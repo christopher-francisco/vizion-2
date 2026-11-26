@@ -1,6 +1,6 @@
 {{- $cs := includeTemplate "colour-schemes.json" . | fromJson -}}
 -- Rendered by chezmoi (.chezmoitemplates/nvim-theme.lua) from the first-run answer `theme` and the
--- iTerm theme profiles. docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md
+-- iTerm theme profiles. docs/design/systems/colour-scheme.md
 return {
   -- The machine's colour scheme: used until the terminal says otherwise.
   default = {{ .theme | quote }},

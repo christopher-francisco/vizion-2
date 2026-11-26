@@ -1,7 +1,7 @@
 #!/bin/sh
 # Claude Code's settings stay the machine's own (Claude Code and /config write them); chezmoi only sets
 # the theme and adds the hooks that keep it following the iTerm window, once each.
-# docs/requirements/0.8.0_CLAUDE_CODE_THEME.md
+# docs/design/tools/claude-code.md
 # stdin: the current file (empty when there's none); stdout: the new one. Without jq, or if the file
 # isn't JSON, it's left as it is.
 in=$(cat) json=${in:-'{}'}

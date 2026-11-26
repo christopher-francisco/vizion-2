@@ -2,7 +2,7 @@
 
 Provisions a Mac with my tools and dotfiles, using [chezmoi](https://www.chezmoi.io) and Homebrew Bundle. Each machine picks a profile (`personal` or `work`) and the groups it wants, so a company laptop can get only part of the setup.
 
-Design and decisions: [`docs/requirements/0.1.0_CHEZMOI_DESIGN.md`](docs/requirements/0.1.0_CHEZMOI_DESIGN.md), [`docs/adr/`](docs/adr). Work queue: [`docs/BOARD.md`](docs/BOARD.md).
+Design and decisions: [`docs/README.md`](docs/README.md) (the map of `docs/design/` and `docs/adr/`). Tasks: [Backlog.md](backlog/) (`backlog task list --plain`).
 
 ## Set up a new Mac
 

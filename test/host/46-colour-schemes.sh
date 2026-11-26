@@ -1,4 +1,4 @@
-# Colour schemes in tmux and Neovim (docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md): every iTerm theme
+# Colour schemes in tmux and Neovim (docs/design/systems/colour-scheme.md): every iTerm theme
 # has a tmux dark/light pair and Neovim backgrounds; the rendered hook and Neovim modules pick the
 # right scheme. The attach flow itself runs in the VMs (test/vm/attach.py).
 themes=$REPO/dot_config/tmux/themes
@@ -56,7 +56,7 @@ expect_none "Neovim: follow_terminal in a headless Neovim inside tmux: no errors
   -c "lua dofile('$mod').setup()" +qa 2>&1)"
 
 # Neovim: the statusline's tmux colours (config/status_colours.lua) are the ones tmux gets from each
-# theme file, resolved here by the shell (docs/requirements/0.4.0_NEOVIM_STATUSLINE.md).
+# theme file, resolved here by the shell (docs/design/tools/neovim.md).
 mkdir -p "$WORK/status-home/.config/tmux" && ln -sfn "$themes" "$WORK/status-home/.config/tmux/themes"
 bad=
 for s in $schemes; do

@@ -77,7 +77,7 @@ set -g @plugin 'christoomey/vim-tmux-navigator'
 
 # Source the theme: the colour scheme and light/dark of the iTerm window in use (theme.sh, run when a
 # window attaches, gets focus or changes appearance); the machine's scheme, dark, until one says.
-# docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md
+# docs/design/systems/colour-scheme.md
 source "~/.config/tmux/themes/{{ .theme }}-dark.tmux.conf"
 set -g @theme "{{ .theme }}-dark"
 set -g focus-events on

@@ -1,6 +1,6 @@
 {{- /* The colour schemes, read from the iTerm theme profiles (ADR 0006): each scheme's dark and light
 background, and the scheme of every profile (a theme profile's own, a size profile's parent's).
-tmux's theme hook and Neovim follow the iTerm window with them (docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md).
+tmux's theme hook and Neovim follow the iTerm window with them (docs/design/systems/colour-scheme.md).
 Use: includeTemplate "colour-schemes.json" . | fromJson */ -}}
 {{- $all := list -}}
 {{- range joinPath .chezmoi.sourceDir "linked/iterm2/DynamicProfiles/*.json" | glob -}}

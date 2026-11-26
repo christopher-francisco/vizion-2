@@ -1,5 +1,5 @@
 -- Neovide (the GUI): window settings, macOS shortcuts and scratch windows.
--- docs/requirements/0.6.0_GUI_EDITORS.md
+-- docs/design/tools/gui-editors.md
 --
 -- A Neovide window started without files is a scratch window: its empty buffer has 'buftype'
 -- nofile, so it is never written and never asks to be saved, and closing the window throws it away.

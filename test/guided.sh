@@ -1,5 +1,5 @@
 #!/bin/bash
-# Guided steps for one VM scenario (docs/requirements/0.1.0_TEST_SUITE.md T4): what only a person
+# Guided steps for one VM scenario (docs/design/testing/test-suite.md T4): what only a person
 # can do, at the VM's window. Called by test/run.sh after `test/vm.sh --guided` left the VM running.
 # Usage: test/guided.sh <scenario> <results dir> [--keep]
 #   --keep   leave the VM running afterwards

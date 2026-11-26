@@ -1,4 +1,4 @@
-# iTerm profiles: the layout of ADR 0006 (docs/requirements/0.2.0_ITERM_PROFILES.md). iTerm rewrites
+# iTerm profiles: the layout of ADR 0006 (docs/design/tools/iterm.md). iTerm rewrites
 # the profile files through their symlinks (ADR 0004), so a UI edit can break any of this.
 dir=$REPO/linked/iterm2/DynamicProfiles
 plist_file=$REPO/linked/iterm2/com.googlecode.iterm2.plist

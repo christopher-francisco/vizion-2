@@ -9,7 +9,7 @@ sourceDir = {{ .chezmoi.sourceDir | quote }}
   name = {{ promptStringOnce . "name" "Git name" | quote }}
   email = {{ promptStringOnce . "email" "Git email for this machine" | quote }}
   {{- /* The colour scheme of iTerm's default profile, tmux and Neovim: the machine's own. A window opened
-  with another iTerm profile brings its scheme to tmux and Neovim (docs/requirements/0.3.0_COLOUR_SCHEME_SYNC.md).
+  with another iTerm profile brings its scheme to tmux and Neovim (docs/design/systems/colour-scheme.md).
   Choices: the iTerm theme profiles. Default: the answer to the question this replaced, iterm.theme. */}}
   {{- $profilesJson := joinPath .chezmoi.sourceDir "linked/iterm2/DynamicProfiles/*.json" | glob }}
   {{- $themes := list }}

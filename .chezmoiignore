@@ -1,4 +1,6 @@
 # Repo-only files, never applied to $HOME. Patterns match target paths.
+backlog
+backlog/**
 bin
 bin/**
 CLAUDE.md

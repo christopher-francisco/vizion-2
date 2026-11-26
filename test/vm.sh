@@ -1,5 +1,5 @@
 #!/bin/bash
-# One clean-VM scenario, unattended (docs/requirements/0.1.0_TEST_SUITE.md T3). Called by test/run.sh.
+# One clean-VM scenario, unattended (docs/design/testing/test-suite.md T3). Called by test/run.sh.
 # Usage: test/vm.sh <scenario> <results dir> [--keep] [--from-github] [--guided]
 #   --keep         leave the VM running afterwards (prints its name and IP)
 #   --from-github  bootstrap from christopher-francisco/vizion-2 on GitHub instead of the working tree
