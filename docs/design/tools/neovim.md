@@ -38,6 +38,7 @@ Inside tmux, tmux-status.nvim hides tmux's bar and lualine takes its place, so i
   | battery | `@text_main` |
 
   Handed to tmux-status.nvim as a `colors` function with `bg = "NONE"`, called again on every `ColorScheme`. That needs tmux-status.nvim from a04aabe on (a colour may be a string or `{fg,bg}`, `colors` may be a function, highlights set at setup).
+- tmux-status.nvim (from 948a41d) reads tmux on a timer, once a second (battery once a minute); drawing the bar only reads that cache. Older versions spawned 8 processes per redraw, ran out of file descriptors and broke lualine (`Failed to refresh statusline: EMFILE`). Both configs' locks are on 948a41d or later.
 - `StatusLine`'s background is cleared on every `ColorScheme`, or Neovim would fill the bar with the scheme's statusline shade. The tabline keeps the scheme's `TabLine` background.
 
 ### Godot (LazyVim)
@@ -58,5 +59,4 @@ No LazyVim extra exists, and no Godot plugin is used (vim-godot rejected, ADR 00
 
 - tmux centres its window list on the whole bar; lualine's `%=` centres it between the left and right parts, so it sits off-centre when they differ in width.
 - Program name and tmux's mode prompts (Pending/Copy/Sync) aren't shown in Neovim's bar.
-- `nvim-legacy` pins an older tmux-status.nvim whose `ColorScheme` callback crashes on its string colours; bumping its lock would fix it.
 - Godot: no DAP, no running scenes from Neovim; Godot doesn't bring the terminal to the front when it opens a script; Godot's editor settings aren't managed.
