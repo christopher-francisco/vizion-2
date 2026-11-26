@@ -12,6 +12,7 @@ vim.opt.spelloptions:append("noplainbuffer")
 vim.opt.statuscolumn = "%=%{v:relnum?v:relnum:v:lnum} %s%C"
 vim.opt.sessionoptions = { "buffers", "curdir", "tabpages", "winsize", "help", "globals", "skiprtp", "folds" }
 vim.opt.wildmode = "longest,full"
+vim.opt.list = false -- no markers for tabs, trailing spaces, etc.
 
 -- Colour scheme and light/dark from the terminal window (config/follow_terminal.lua)
 require("config.follow_terminal").setup()

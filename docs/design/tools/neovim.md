@@ -15,7 +15,9 @@ Two configs side by side, both synced through git and both restored on install: 
 - LazyVim sits at the plain `~/.config/nvim` so every caller gets it, including those that don't go through zsh (git's `core.editor`, `$VISUAL` from GUI apps, `sudoedit`).
 - Both are copied chezmoi files (`dot_config/exact_nvim/…`, `dot_config/exact_nvim-legacy/…`); every folder is `exact_`, so stray files are removed. Only each `lazy-lock.json` is a symlink into `linked/<config>/`, since lazy.nvim rewrites it.
 - Plugins are restored from the locks by `40-plugins`, plus Mason tools and treesitter parsers for LazyVim ([bootstrap](../setup/bootstrap.md)). Language servers and formatters come from Mason (no global npm). `nvim-legacy` has no Mason and expects global binaries, so it lacks formatting, linting and some LSPs: accepted.
-- LazyVim extras are in `lazyvim.json` (snacks picker/explorer, luasnip, mini-surround, prettier, typescript, json, tailwind, terraform, yaml, markdown, vscode).
+- LazyVim extras are in `lazyvim.json` (snacks picker/explorer, luasnip, mini-surround, prettier, go, typescript, json, tailwind, terraform, yaml, markdown, vscode).
+- Language servers beyond the extras are in `plugins/lsp.lua`: `lua_ls`, `cssls`, `cssmodules_ls`, `graphql` (no extra exists; it only starts in a project with a GraphQL config such as `.graphqlrc`) and Godot's `gdscript` (below). The Go extra's Mason tools are built with `go install`, so Go comes from asdf (`dot_tool-versions`).
+- Diagnostics show in the sign column and on hover (`<leader>cd`), with no virtual text at the end of the line. `list` is off, so tabs and trailing spaces have no markers.
 - Both keep the Neovim side of vim-tmux-navigator ([tmux](tmux.md)).
 
 ### Statusline (LazyVim)
